@@ -1,0 +1,19 @@
+{
+  "name": "calculadora-rankeada",
+  "version": "1.0.0",
+  "description": "Calculadora de Partidas Rankeadas - Desafio DIO Formação Lógica de Programação",
+  "main": "calculadora-rankeada.js",
+  "scripts": {
+    "test": "node calculadora-rankeada.js",
+    "start": "node calculadora-rankeada.js --interativo"
+  },
+  "keywords": [
+    "dio",
+    "logica-programacao",
+    "javascript",
+    "nodejs",
+    "ranked-calculator"
+  ],
+  "author": "",
+  "license": "MIT"
+}
